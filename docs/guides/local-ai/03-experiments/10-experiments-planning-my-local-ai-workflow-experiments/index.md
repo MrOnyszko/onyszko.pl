@@ -1,5 +1,10 @@
 # 10 - Experiments: Planning My Local AI Workflow Experiments<no value>
 
+{{< callout context="note" title="The guide is closed" >}}
+The series ended. Read [Summarizing the local LLMs guide](/blog/summarizing-the-local-llms-guide/) for the results
+and the method that replaced it.
+{{< /callout >}}
+
 I am planning a series of experiments to test small language models with different OpenCode skills. I don't know what
 results I will get, and that excites me.
 

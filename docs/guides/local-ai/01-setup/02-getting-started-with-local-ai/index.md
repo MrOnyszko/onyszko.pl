@@ -1,5 +1,10 @@
 # 02 - Getting Started with Local AI<no value>
 
+{{< callout context="note" title="The guide is closed" >}}
+The series ended. Read [Summarizing the local LLMs guide](/blog/summarizing-the-local-llms-guide/) for the results
+and the method that replaced it.
+{{< /callout >}}
+
 In this post, I will show you how to set up a local AI environment and run your first model in under 30 minutes.
 
 ## Why

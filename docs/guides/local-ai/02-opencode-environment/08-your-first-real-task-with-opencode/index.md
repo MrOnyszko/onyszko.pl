@@ -1,5 +1,10 @@
 # 08 - Your First Real Task with OpenCode<no value>
 
+{{< callout context="note" title="The guide is closed" >}}
+The series ended. Read [Summarizing the local LLMs guide](/blog/summarizing-the-local-llms-guide/) for the results
+and the method that replaced it.
+{{< /callout >}}
+
 In this post, I will show you how to give OpenCode its first meaningful task—something beyond toy examples that actually
 moves the needle on your project.
 

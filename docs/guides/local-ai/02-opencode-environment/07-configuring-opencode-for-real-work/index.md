@@ -1,5 +1,10 @@
 # 07 - Configuring OpenCode for Real Work<no value>
 
+{{< callout context="note" title="The guide is closed" >}}
+The series ended. Read [Summarizing the local LLMs guide](/blog/summarizing-the-local-llms-guide/) for the results
+and the method that replaced it.
+{{< /callout >}}
+
 In this post, we will move beyond OpenCode's default settings and configure it for actual development work using local
 models.
 

@@ -1,16 +1,19 @@
 # 01 - Local AI Introduction<no value>
 
+{{< callout context="note" title="The guide is closed" >}}
+The series ended. Read [Summarizing the local LLMs guide](/blog/summarizing-the-local-llms-guide/) for the results
+and the method that replaced it.
+{{< /callout >}}
+
 This guide walks you through setting up a local AI development environment and building AI-assisted workflows using
 open-source tools.
 
 ## What You'll Learn
 
-1. **Setup** — Hardware requirements, LM Studio installation, first model
-2. **OpenCode Environment** — Installing, configuring, and using OpenCode with local models
-3. **Agents** — Creating specialized AI agents for different roles
-4. **Skills** — Building reusable skills for consistent outputs
-5. **Full Workflow** — Complete feature development with AI assistance
-6. **Assessment** — What works and what doesn't
+1. **Setup**: Hardware requirements, LM Studio installation, first model
+2. **OpenCode Environment**: Installing, configuring, and using OpenCode with local models
+3. **Experiments**: Testing skills with local models and quantizations
+4. **Summary**: What the guide found, and the method that replaced it
 
 ## Prerequisites
 

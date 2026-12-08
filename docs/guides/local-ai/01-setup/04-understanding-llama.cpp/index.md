@@ -1,5 +1,10 @@
 # 04 - Understanding llama.cpp<no value>
 
+{{< callout context="note" title="The guide is closed" >}}
+The series ended. Read [Summarizing the local LLMs guide](/blog/summarizing-the-local-llms-guide/) for the results
+and the method that replaced it.
+{{< /callout >}}
+
 I will show you what happens under the hood in LM Studio, and when diving into llama.cpp directly saves you time.
 
 ## Why

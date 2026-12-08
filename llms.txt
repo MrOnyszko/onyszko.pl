@@ -11,6 +11,7 @@
 
 > Read product updates, release highlights, and practical tips that explain what’s new, why it matters, and how to get the most value from this project.
 
+- [Summarizing the local LLMs guide](/blog/summarizing-the-local-llms-guide/): The Local LLM Guide is closed. It went obsolete before it was finished, but it produced a co-programming method for local models, now published as a repo of skills.
 
 ## Documentation
 
@@ -25,6 +26,5 @@
 - [Setup](/docs/guides/local-ai/01-setup/): A comprehensive series on setting up and using local LLMs for software development.
 - [OpenCode Environment](/docs/guides/local-ai/02-opencode-environment/): A comprehensive series on setting up and using local LLMs for software development.
 - [Experiments](/docs/guides/local-ai/03-experiments/)
-- [Workflow](/docs/guides/local-ai/04-workflow/): A comprehensive series on setting up and using local LLMs for software development.
-- [Assessment](/docs/guides/local-ai/05-assesment/): An honest assessment of local AI development workflows—what works well in production, where they fall short, and when to choose local vs cloud.
+- [Summary](/docs/guides/local-ai/04-summary/): The Local LLM Guide is closed. The closing post summarizes what the experiments found and the workflow that replaced the guide.
 

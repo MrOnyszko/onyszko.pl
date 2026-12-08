@@ -1,5 +1,10 @@
 # 05 - Installing OpenCode and Connecting it to LM Studio<no value>
 
+{{< callout context="note" title="The guide is closed" >}}
+The series ended. Read [Summarizing the local LLMs guide](/blog/summarizing-the-local-llms-guide/) for the results
+and the method that replaced it.
+{{< /callout >}}
+
 In this post, I will show you how to install OpenCode and connect it to your local LM Studio instance for private,
 offline AI-assisted development.
 

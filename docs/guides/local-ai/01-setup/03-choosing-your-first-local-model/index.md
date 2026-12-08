@@ -1,5 +1,10 @@
 # 03 - Choosing Your First Local Model<no value>
 
+{{< callout context="note" title="The guide is closed" >}}
+The series ended. Read [Summarizing the local LLMs guide](/blog/summarizing-the-local-llms-guide/) for the results
+and the method that replaced it.
+{{< /callout >}}
+
 I will show you how to pick your first local LLM based on your hardware, without wasting hours downloading models that
 won't fit in memory.
 

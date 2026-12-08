@@ -1,5 +1,10 @@
 # 06 - How OpenCode Actually Works<no value>
 
+{{< callout context="note" title="The guide is closed" >}}
+The series ended. Read [Summarizing the local LLMs guide](/blog/summarizing-the-local-llms-guide/) for the results
+and the method that replaced it.
+{{< /callout >}}
+
 In this post, I will explain how OpenCode processes your requests as an agentic coding assistant and what you should
 realistically expect from it.
 
