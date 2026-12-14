@@ -12,6 +12,7 @@
 > Read product updates, release highlights, and practical tips that explain what’s new, why it matters, and how to get the most value from this project.
 
 - [Summarizing the local LLMs guide](/blog/summarizing-the-local-llms-guide/): The Local LLM Guide is closed. It went obsolete before it was finished, but it produced a co-programming method for local models, now published as a repo of skills.
+- [The Flowkey could be even better](/blog/the-flowkey-could-be-even-better/): A few weeks of piano practice with Flowkey surfaced three UX flaws. So I designed the features I wished I had: a returning-user home page, a song preview that shows the difficulty, and saved practice sections in the player.
 
 ## Documentation
 
